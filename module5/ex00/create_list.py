@@ -1,0 +1,4 @@
+#!/usr/bin/env python3
+
+numberds = [2, 8, 9, 48, 8, -12, 2]
+print (numberds)
