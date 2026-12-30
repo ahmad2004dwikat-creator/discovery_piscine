@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Free Bread & Fred Launch Boosts Cooperative Play in Amman</p>
+            <br>
+            <p>On November 29, 2026 a local gaming center received a surprise 100 % discount on the newly released cooperative title Bread & Fred. The instant download sparked a quick effort to craft a concise English intro for the center’s audience. This free‑game push offers a rare chance for Jordanian gamers to dive into a fresh multiplayer experience without a price tag.</p>
+            <br>
+            <p>Bread & Fred is built around paired players solving whimsical puzzles in a shared kitchen setting, demanding communication and teamwork. Its simple controls and lighthearted art style lower the barrier to entry, making it ideal for casual groups and budding esports teams alike. By offering the game for free, the promotion removes financial friction and encourages players to experiment with cooperative dynamics that are still underrepresented in the region’s competitive scene.</p>
+            <br>
+            <p>The gaming center’s staff seized the moment, downloading the title immediately and preparing a short English briefing to guide newcomers. The approach highlights how a single promotional event can seed a cooperative culture, prompting local gamers to form impromptu teams and explore new strategic interactions. As word spreads, the center expects increased foot traffic and a boost in community engagement around multiplayer sessions.</p>
+            <br>
+            <p>The center’s manager summed up the initiative: "I've already downloaded it. I just want you to tell them about the game in short sentences, without emojis."</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Free Game, Zero Effort: Bread & Fred Arrives</p>
+            <br>
+            <p>On November 29, 2026, a modest gaming center became the unlikely venue for a 100% discount on the cooperative title Bread & Fred. The promotion turned a routine shift into a brief exercise in English copywriting.</p>
+            <br>
+            <p>The game was offered at a full discount, meaning the price tag vanished entirely. I downloaded the file immediately, as any rational employee would when faced with a cost‑free download.</p>
+            <br>
+            <p>My assignment was simple: craft a concise English blurb for the center’s patrons, a task that required neither flair nor emojis. The goal was to inform local gamers about a cooperative experience they might otherwise never encounter.</p>
+            <br>
+            <p>While the promotion itself is now a footnote, its side effect is a modest exposure to a genre that relies on teamwork. For a community accustomed to solo play, a free taste of cooperation may be the most persuasive advertisement.</p>
+            <br>
+            <p>The center’s manager summed it up succinctly: "I've already downloaded it. I just want you to tell them about the game in short sentences, without emojis."</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
